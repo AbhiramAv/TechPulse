@@ -1,0 +1,62 @@
+.glass {
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+  border-radius: 16px;
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  box-shadow: var(--glass-shadow);
+  position: relative;
+  overflow: hidden;
+  will-change: transform;
+  transition: background 0.3s, border-color 0.3s, box-shadow 0.3s;
+}
+
+.glass::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: radial-gradient(
+    circle at var(--sx, 50%) var(--sy, 50%),
+    rgba(255,255,255,0.22) 0%,
+    transparent 60%
+  );
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.3s;
+  z-index: 10;
+}
+.glass:hover { background: var(--glass-hov); }
+.glass:hover::after { opacity: 1; }
+
+.glass-sm {
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+  border-radius: 12px;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  box-shadow: var(--glass-shadow);
+}
+
+/* --accent is set per-component via React style prop, fallback is --indigo */
+.hero-accent::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--accent, var(--indigo)), color-mix(in srgb, var(--accent, var(--indigo)) 60%, transparent));
+  border-radius: 16px 16px 0 0;
+  z-index: 1;
+}
+
+.hero-accent {
+  border-color: color-mix(in srgb, var(--accent, var(--indigo)) 25%, var(--glass-border));
+}
+
+.up   { color: var(--forest); }
+.dn   { color: var(--red); }
+.eq   { color: var(--muted); }
+.over  { color: var(--red); }
+.under { color: var(--forest); }
+.bal   { color: var(--rust); }
+.hidden { display: none !important; }

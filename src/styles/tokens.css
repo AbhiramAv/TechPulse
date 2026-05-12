@@ -1,0 +1,80 @@
+*,*::before,*::after { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; scroll-behavior: smooth; }
+
+:root {
+  --bg0: #d4c9bc;
+  --bg1: #ddd4c6;
+  --text: #1c1510;
+  --text2: #3a3028;
+  --muted: #7a7068;
+  --dim: #b0a498;
+
+  --glass: rgba(255,255,255,0.42);
+  --glass-hov: rgba(255,255,255,0.58);
+  --glass-border: rgba(255,255,255,0.65);
+  --glass-nav: rgba(212,201,188,0.8);
+  --glass-shadow: 0 4px 24px rgba(0,0,0,0.08), inset 0 1px 0 rgba(255,255,255,0.6);
+
+  --blob1: rgba(100,80,200,0.15);
+  --blob2: rgba(200,100,30,0.12);
+  --blob3: rgba(30,140,100,0.10);
+
+  --red: #dc2626;
+  --indigo: #4338ca;  --indigo-lt: rgba(67,56,202,0.12);
+  --orange: #c4550a;  --orange-lt: rgba(196,85,10,0.12);
+  --forest: #155e36;  --forest-lt: rgba(21,94,54,0.10);
+  --mauve:  #5b21b6;  --mauve-lt:  rgba(91,33,182,0.10);
+  --teal:   #0f766e;  --teal-lt:   rgba(15,118,110,0.10);
+  --rust:   #92400e;  --rust-lt:   rgba(146,64,14,0.10);
+}
+
+body.dark {
+  --bg0: #18140f;
+  --bg1: #1f1a13;
+  --text: #f0e8dc;
+  --text2: #c8beb2;
+  --muted: #a89e94;
+  --dim: #6e6560;
+
+  --glass: rgba(255,255,255,0.055);
+  --glass-hov: rgba(255,255,255,0.095);
+  --glass-border: rgba(255,255,255,0.1);
+  --glass-nav: rgba(24,20,15,0.85);
+  --glass-shadow: 0 4px 24px rgba(0,0,0,0.35), inset 0 1px 0 rgba(255,255,255,0.06);
+
+  --blob1: rgba(100,80,220,0.18);
+  --blob2: rgba(220,120,30,0.14);
+  --blob3: rgba(30,160,100,0.12);
+
+  --red: #f87171;
+  --indigo: #818cf8;  --indigo-lt: rgba(129,140,248,0.12);
+  --orange: #fb923c;  --orange-lt: rgba(251,146,60,0.12);
+  --forest: #4ade80;  --forest-lt: rgba(74,222,128,0.10);
+  --mauve:  #c084fc;  --mauve-lt:  rgba(192,132,252,0.10);
+  --teal:   #2dd4bf;  --teal-lt:   rgba(45,212,191,0.10);
+  --rust:   #fbbf24;  --rust-lt:   rgba(251,191,36,0.10);
+}
+
+body {
+  background: var(--bg0);
+  color: var(--text);
+  font-family: 'Space Grotesk', sans-serif;
+  font-feature-settings: 'kern', 'liga', 'calt', 'tnum';
+  min-height: 100vh;
+  position: relative;
+  transition: background 0.4s, color 0.4s;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background:
+    radial-gradient(ellipse 60% 50% at 15% 10%,  var(--blob1), transparent 70%),
+    radial-gradient(ellipse 50% 45% at 85% 20%,  var(--blob2), transparent 70%),
+    radial-gradient(ellipse 45% 40% at 50% 80%,  var(--blob3), transparent 65%),
+    radial-gradient(ellipse 35% 35% at 80% 75%,  var(--blob1), transparent 60%);
+  transition: background 0.4s;
+}

@@ -1,0 +1,50 @@
+/* src/components/now/GHSidebar.css */
+.repo-row {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.52rem 0;
+  border-bottom: 1px solid rgba(0,0,0,0.06);
+}
+body.dark .repo-row { border-color: rgba(255,255,255,0.06); }
+.repo-row:last-child { border: none; }
+.repo-rank  { font-family: 'JetBrains Mono', monospace; font-size: 0.6rem; color: var(--dim); width: 18px; text-align: right; flex-shrink: 0; font-feature-settings: 'tnum'; }
+.repo-name  { font-size: 0.72rem; font-weight: 500; flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--text); }
+.repo-lang  { font-family: 'JetBrains Mono', monospace; font-size: 0.5rem; padding: 2px 7px; border-radius: 4px; font-weight: 700; flex-shrink: 0; }
+.repo-stars { font-family: 'JetBrains Mono', monospace; font-size: 0.64rem; font-weight: 700; flex-shrink: 0; font-feature-settings: 'tnum'; }
+
+/* Language horizontal bars */
+.lang-list { display: flex; flex-direction: column; gap: 0.55rem; }
+.lang-row  { display: flex; align-items: center; gap: 0.6rem; }
+.lang-name {
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: var(--text);
+  width: 5.8rem;
+  flex-shrink: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.lang-track {
+  flex: 1;
+  height: 7px;
+  background: rgba(0,0,0,0.08);
+  border-radius: 4px;
+  overflow: hidden;
+}
+body.dark .lang-track { background: rgba(255,255,255,0.08); }
+.lang-fill {
+  height: 100%;
+  border-radius: 4px;
+  transition: width 0.9s cubic-bezier(0.4,0,0.2,1);
+}
+.lang-pct {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  font-weight: 700;
+  width: 2.4rem;
+  text-align: right;
+  flex-shrink: 0;
+  font-feature-settings: 'tnum';
+}

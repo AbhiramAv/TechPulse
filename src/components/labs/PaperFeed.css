@@ -1,0 +1,65 @@
+/* src/components/labs/PaperFeed.css */
+.pf-row {
+  display: flex;
+  border-bottom: 1px solid var(--glass-border);
+  transition: background 0.15s;
+}
+.pf-row:last-child { border-bottom: none; }
+.pf-row:hover { background: rgba(255,255,255,0.14); }
+body.dark .pf-row:hover { background: rgba(255,255,255,0.04); }
+
+.pf-accent {
+  width: 4px;
+  flex-shrink: 0;
+}
+.pf-row:first-child .pf-accent { border-radius: 16px 0 0 0; }
+.pf-row:last-child  .pf-accent { border-radius: 0 0 0 16px; }
+
+.pf-content { flex: 1; padding: 0.9rem 1.1rem; min-width: 0; }
+
+.pf-top {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.45rem;
+}
+
+.pf-cat {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.58rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  padding: 0.13rem 0.42rem;
+  border-radius: 3px;
+}
+.pf-date {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.6rem;
+  color: var(--dim);
+}
+.pf-link-hint {
+  font-size: 0.55rem;
+  color: var(--dim);
+  margin-left: auto;
+}
+
+.pf-title {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text);
+  line-height: 1.45;
+  margin-bottom: 0.2rem;
+}
+.pf-author {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.62rem;
+  color: var(--muted);
+  margin-bottom: 0.45rem;
+}
+.pf-abstract {
+  font-size: 0.72rem;
+  color: var(--muted);
+  line-height: 1.65;
+  font-style: italic;
+}

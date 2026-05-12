@@ -1,0 +1,20 @@
+/* src/components/now/HeroStats.css */
+.hero-card {
+  padding: 1.1rem;
+  position: relative;
+  overflow: hidden;
+}
+.hc-icon { font-size: 1.15rem; margin-bottom: 0.5rem; }
+
+.tt-compare {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.58rem;
+  margin-top: 0.35rem;
+  font-feature-settings: 'tnum';
+}
+.tt-was { color: var(--dim); text-decoration: line-through; }
+.tt-arr { color: var(--indigo); }
+.tt-now { color: var(--forest); font-weight: 700; }

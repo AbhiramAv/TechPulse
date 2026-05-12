@@ -1,0 +1,23 @@
+/* src/components/Ticker.css */
+.ticker {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: var(--glass-nav);
+  border-top: 1px solid var(--glass-border);
+  backdrop-filter: blur(20px);
+  padding: 0.38rem 0;
+  overflow: hidden;
+  z-index: 300;
+}
+.ticker-inner {
+  display: inline-flex;
+  gap: 2rem;
+  white-space: nowrap;
+  animation: tick 40s linear infinite;
+}
+@keyframes tick {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}

@@ -1,0 +1,96 @@
+/* src/components/labs/ResearchGap.css */
+.rg-axis {
+  display: flex;
+  justify-content: space-between;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  margin-bottom: 1rem;
+  opacity: 0.7;
+}
+
+.rg-row {
+  display: grid;
+  grid-template-columns: 1fr 180px 1fr auto;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid var(--glass-border);
+}
+.rg-row:last-of-type { border-bottom: none; }
+
+/* Left bar track — content aligns right so bar grows ← */
+.rg-left {
+  display: flex;
+  justify-content: flex-end;
+  height: 8px;
+  background: rgba(79,70,229,0.1);
+  border-radius: 4px;
+  overflow: hidden;
+}
+.rg-dep-fill {
+  height: 100%;
+  border-radius: 4px;
+  transition: width 0.85s cubic-bezier(0.4,0,0.2,1);
+  opacity: 0.85;
+}
+
+/* Right bar track — content aligns left so bar grows → */
+.rg-right {
+  display: flex;
+  justify-content: flex-start;
+  height: 8px;
+  background: rgba(8,145,178,0.1);
+  border-radius: 4px;
+  overflow: hidden;
+}
+.rg-res-fill {
+  height: 100%;
+  border-radius: 4px;
+  transition: width 0.85s cubic-bezier(0.4,0,0.2,1);
+  opacity: 0.85;
+}
+
+.rg-center { text-align: center; }
+.rg-task {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 0.2rem;
+}
+.rg-ranks {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.62rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.35rem;
+}
+.rg-ranks-sep { color: var(--dim); font-size: 0.46rem; }
+
+.rg-verdict {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.58rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  border: 1px solid;
+  border-radius: 3px;
+  padding: 0.15rem 0.4rem;
+  white-space: nowrap;
+}
+
+.rg-legend {
+  display: flex;
+  gap: 1.5rem;
+  margin-top: 1rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--glass-border);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.58rem;
+  color: var(--muted);
+}
+.rg-legend-item { display: flex; align-items: center; gap: 0.35rem; }
+.rg-legend-dot  { width: 7px; height: 7px; border-radius: 50%; flex-shrink: 0; }

@@ -1,0 +1,34 @@
+/* src/components/now/TruthTable.css */
+.tt-scroll { overflow-x: auto; }
+
+.tt-scroll table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 560px;
+}
+.tt-scroll th {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.64rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--dim);
+  padding: 0.4rem 0.65rem;
+  border-bottom: 2px solid var(--glass-border);
+  text-align: left;
+}
+.tt-scroll th.r { text-align: right; }
+.tt-scroll td {
+  padding: 0.75rem 0.65rem;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  vertical-align: middle;
+}
+body:not(.dark) .tt-scroll td { border-bottom: 1px solid rgba(0,0,0,0.06); }
+.tt-scroll tr:hover td { background: var(--glass-hov); }
+
+.dbar-row { display: flex; align-items: center; gap: 5px; margin-bottom: 5px; }
+.dbar-k { font-family: 'JetBrains Mono', monospace; font-size: 0.62rem; width: 38px; flex-shrink: 0; text-transform: uppercase; letter-spacing: 0.05em; }
+.dbar-track { flex: 1; height: 5px; background: rgba(0,0,0,0.08); border-radius: 2px; overflow: hidden; }
+body.dark .dbar-track { background: rgba(255,255,255,0.08); }
+.dbar-fill { height: 100%; border-radius: 2px; transition: width 0.9s cubic-bezier(0.4,0,0.2,1); }
+.dbar-v { font-family: 'JetBrains Mono', monospace; font-size: 0.62rem; width: 65px; text-align: right; flex-shrink: 0; font-feature-settings: 'tnum'; }

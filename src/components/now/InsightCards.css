@@ -1,0 +1,87 @@
+/* src/components/now/InsightCards.css */
+.sf-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.1rem 0.65rem;
+  border-bottom: 1px solid var(--glass-border);
+}
+
+.sf-live-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #16a34a;
+  box-shadow: 0 0 7px #16a34a88;
+  flex-shrink: 0;
+  animation: sf-blink 2.2s ease-in-out infinite;
+}
+@keyframes sf-blink {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.35; }
+}
+
+.sf-live-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.58rem;
+  font-weight: 700;
+  color: #16a34a;
+  letter-spacing: 0.14em;
+}
+
+.sf-title {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  font-weight: 500;
+  color: var(--muted);
+  letter-spacing: 0.06em;
+}
+
+.sf-list { padding: 0.2rem 0 0.3rem; }
+
+.sf-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.8rem;
+  padding: 0.55rem 1.1rem;
+}
+
+.sf-icon-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-shrink: 0;
+  width: 1.4rem;
+}
+.sf-icon { font-size: 0.9rem; line-height: 1.2; }
+.sf-line {
+  width: 1px;
+  flex: 1;
+  min-height: 10px;
+  background: var(--glass-border);
+  margin-top: 5px;
+}
+
+.sf-body { flex: 1; min-width: 0; }
+.sf-text {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--text);
+  line-height: 1.4;
+}
+.sf-sub {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.62rem;
+  color: var(--muted);
+  margin-top: 3px;
+  line-height: 1.5;
+}
+
+.sf-time {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.58rem;
+  font-weight: 700;
+  flex-shrink: 0;
+  padding-top: 2px;
+  text-align: right;
+}

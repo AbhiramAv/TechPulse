@@ -1,0 +1,79 @@
+.df-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid var(--glass-border);
+}
+
+.df-row:last-child { border-bottom: none; }
+
+.df-rank {
+  font-family: 'Bebas Neue', 'JetBrains Mono', monospace;
+  font-size: 1.1rem;
+  color: var(--dim);
+  width: 1.4rem;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.df-info {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.df-name {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.df-owner {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.6rem;
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.df-bar-wrap {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.df-bar-track {
+  flex: 1;
+  height: 4px;
+  background: var(--glass-border);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.df-bar-fill {
+  height: 100%;
+  background: var(--teal);
+  border-radius: 2px;
+  transition: width 0.6s ease;
+}
+
+.df-val {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.62rem;
+  color: var(--teal);
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.df-likes {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.62rem;
+  color: #f43f5e;
+  flex-shrink: 0;
+}
